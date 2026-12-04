@@ -49,6 +49,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,#c
 @keyframes pulse{50%{opacity:.75}}
 .cvTop{position:absolute;top:max(40px,calc(env(safe-area-inset-top,0px) + 26px));left:0;right:0;text-align:center;z-index:2;transition:opacity .4s}
 .cvTop .bless{font:400 22px/1.4 "Amiri",serif;color:#5a5047;direction:rtl}
+.cvLogo{display:block;height:112px;width:auto;margin:14px auto 0;filter:drop-shadow(0 2px 6px rgba(46,42,36,.18))}
 #cover.playing .tap{opacity:0;animation:none}
 #cover.playing .cvTop{opacity:0}
 
@@ -142,6 +143,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,#c
 
 /* footer */
 .end{padding-block:54px 48px;text-align:center;background:var(--card)}
+.endLogo{display:block;height:96px;width:auto;margin:0 auto 16px}
 .rv{transition:opacity 1s ease,transform 1s ease}
 .rv.pre{opacity:.001;transform:translateY(16px)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -152,7 +154,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,#c
 <div id="cover" role="button" tabindex="0" aria-label="Open the invitation">
   <div class="cv">
     <video id="opener" src="assets/intro.mp4" poster="assets/cover.jpg" muted playsinline preload="auto"></video>
-    <div class="cvTop"><div class="bless" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div></div>
+    <div class="cvTop"><div class="bless" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><img class="cvLogo" src="assets/logooo.png" alt="Wafa &amp; Asif"></div>
     <div class="tap">TAP TO OPEN</div>
   </div>
 </div>
@@ -259,7 +261,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,#c
 </section>
 
 <footer class="end pad">
-  <div class="mono" aria-hidden="true"><span data-t="brideI"></span><span data-t="groomI"></span></div>
+  <img class="endLogo" src="assets/logooo.png" alt="Wafa &amp; Asif">
   <div class="names"><span data-t="groomFull"></span><em>and</em><span data-t="brideFull"></span></div>
   <div class="cap" style="margin-top:10px" data-t="dateLong"></div>
   <div style="font-style:italic;color:var(--soft);margin-top:10px">With duas, <br> <span data-t="duasFrom"></span></div>
